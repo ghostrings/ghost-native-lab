@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.so
+*.zip
+*.log
+review.json
+runtime/
+evidence/
+private/
+/dist/
+.DS_Store
+Thumbs.db

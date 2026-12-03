@@ -1,0 +1,310 @@
+{
+  "scope": "OFFLINE_SYNTHETIC_MODEL",
+  "pool": [
+    {
+      "step": 1,
+      "action": {
+        "operation": "buy",
+        "amount": "100000000000",
+        "minimumOutput": "1"
+      },
+      "state": {
+        "phase": "ready",
+        "version": "1",
+        "base": "210896722074316",
+        "quote": "88576623264",
+        "creatorDue": "542305857",
+        "platformDue": "1265380333",
+        "carry": 0,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "receipt": [
+        "0",
+        "789103277925684",
+        "90384309454",
+        "0",
+        "0",
+        "9615690546",
+        "1807686190",
+        "542305857",
+        "1265380333",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "step": 2,
+      "action": {
+        "operation": "graduate",
+        "amount": "0",
+        "minimumOutput": "0"
+      },
+      "state": {
+        "phase": "pool",
+        "version": "2",
+        "base": "210896722074316",
+        "quote": "88576623264",
+        "creatorDue": "542305857",
+        "platformDue": "1265380333",
+        "carry": 0,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "receipt": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "step": 3,
+      "action": {
+        "operation": "buy",
+        "amount": "9615690546",
+        "minimumOutput": "1"
+      },
+      "state": {
+        "phase": "pool",
+        "version": "3",
+        "base": "190617545907958",
+        "quote": "97999999999",
+        "creatorDue": "600000000",
+        "platformDue": "1400000001",
+        "carry": 3,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "receipt": [
+        "0",
+        "20279176166358",
+        "9615690546",
+        "0",
+        "0",
+        "0",
+        "192313811",
+        "57694143",
+        "134619668",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "step": 4,
+      "action": {
+        "operation": "sell",
+        "amount": "20279176166358",
+        "minimumOutput": "1"
+      },
+      "state": {
+        "phase": "pool",
+        "version": "4",
+        "base": "210896722074316",
+        "quote": "88576623265",
+        "creatorDue": "656540260",
+        "platformDue": "1531927276",
+        "carry": 8,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "receipt": [
+        "20279176166358",
+        "0",
+        "0",
+        "9234909199",
+        "0",
+        "0",
+        "188467535",
+        "56540260",
+        "131927275",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "step": 5,
+      "action": {
+        "operation": "creator_claim",
+        "amount": "656540260",
+        "minimumOutput": "0"
+      },
+      "state": {
+        "phase": "pool",
+        "version": "5",
+        "base": "210896722074316",
+        "quote": "88576623265",
+        "creatorDue": "0",
+        "platformDue": "1531927276",
+        "carry": 8,
+        "creatorPaid": "656540260",
+        "platformPaid": "0"
+      },
+      "receipt": [
+        "0",
+        "0",
+        "0",
+        "656540260",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "656540260",
+        "0"
+      ]
+    },
+    {
+      "step": 6,
+      "action": {
+        "operation": "platform_claim",
+        "amount": "1531927276",
+        "minimumOutput": "0"
+      },
+      "state": {
+        "phase": "pool",
+        "version": "6",
+        "base": "210896722074316",
+        "quote": "88576623265",
+        "creatorDue": "0",
+        "platformDue": "0",
+        "carry": 8,
+        "creatorPaid": "656540260",
+        "platformPaid": "1531927276"
+      },
+      "receipt": [
+        "0",
+        "0",
+        "0",
+        "1531927276",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1531927276"
+      ]
+    }
+  ],
+  "split": [
+    {
+      "step": 1,
+      "action": {
+        "operation": "buy",
+        "amount": "250000000",
+        "minimumOutput": "1"
+      },
+      "receipt": [
+        "0",
+        "8105202216523",
+        "250000000",
+        "0",
+        "0",
+        "0",
+        "5000000",
+        "1500000",
+        "3500000",
+        "0",
+        "0"
+      ],
+      "state": {
+        "phase": "curve",
+        "version": "1",
+        "base": "991894797783477",
+        "quote": "245000000",
+        "creatorDue": "1500000",
+        "platformDue": "3500000",
+        "carry": 0,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "traderLamports": "0",
+      "traderTokens": "8105202216523",
+      "notes": []
+    },
+    {
+      "step": 2,
+      "action": {
+        "operation": "split",
+        "amount": "4052601108261",
+        "minimumOutput": "0"
+      },
+      "receipt": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "state": {
+        "phase": "curve",
+        "version": "1",
+        "base": "991894797783477",
+        "quote": "245000000",
+        "creatorDue": "1500000",
+        "platformDue": "3500000",
+        "carry": 0,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "traderLamports": "0",
+      "traderTokens": "8105202216523",
+      "notes": [
+        "4052601108261",
+        "4052601108262"
+      ]
+    },
+    {
+      "step": 3,
+      "action": {
+        "operation": "sell",
+        "amount": "4052601108261",
+        "minimumOutput": "1"
+      },
+      "receipt": [
+        "4052601086130",
+        "0",
+        "0",
+        "120503469",
+        "22131",
+        "0",
+        "2459255",
+        "737776",
+        "1721479",
+        "0",
+        "0"
+      ],
+      "state": {
+        "phase": "curve",
+        "version": "2",
+        "base": "995947398869607",
+        "quote": "122037276",
+        "creatorDue": "2237776",
+        "platformDue": "5221479",
+        "carry": 5,
+        "creatorPaid": "0",
+        "platformPaid": "0"
+      },
+      "traderLamports": "120503469",
+      "traderTokens": "4052601130393",
+      "notes": [
+        "22131",
+        "4052601108262"
+      ]
+    }
+  ]
+}

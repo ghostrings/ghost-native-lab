@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve release checksums across Git checkouts on Windows and Unix.
+* -text
+*.png binary
+
+# Preserve original RFC-style CSV line endings.
+*.csv whitespace=cr-at-eol

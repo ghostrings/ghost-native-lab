@@ -1,0 +1,95 @@
+{
+  "snapshotDate": "2026-12-03",
+  "scope": "PUBLIC_OFFLINE_DEMO",
+  "historicalLocalEvidence": "OPERATOR_REPORTED",
+  "nativePool": "PASSED_LOCAL_REPORTED",
+  "twoMarkets": "PASSED_LOCAL_REPORTED",
+  "metadataArtifact": "BUILT_REVIEW_PENDING",
+  "liveMetadata": "NOT_EXERCISED",
+  "liveEmberRoutes": "NOT_EXERCISED",
+  "publicRouteMigration": "NOT_DEPLOYED",
+  "externalDexIntegration": "EXCLUDED_NATIVE_POOL_SCOPE",
+  "permanentLiquidityLock": "NOT_ESTABLISHED",
+  "production": "BLOCKED",
+  "release": "BLOCKED",
+  "gates": [
+    {
+      "milestone": "V5.6",
+      "gate": "Same-owner note splitting",
+      "status": "PASSED_LOCAL_REPORTED",
+      "evidenceScope": "18 coordinator receipts; 1 split receipt"
+    },
+    {
+      "milestone": "V5.7",
+      "gate": "Independent split recovery",
+      "status": "PASSED_LOCAL_REPORTED",
+      "evidenceScope": "Separate recovery process; sibling simulation not submitted"
+    },
+    {
+      "milestone": "V5.8 FIX1",
+      "gate": "Two funded and traded markets",
+      "status": "PASSED_LOCAL_REPORTED",
+      "evidenceScope": "2 assets; 36 coordinator receipts; first market unchanged"
+    },
+    {
+      "milestone": "V5.9",
+      "gate": "Native pool and fee claims",
+      "status": "PASSED_LOCAL_REPORTED",
+      "evidenceScope": "42 receipts; 7 proofs; both liabilities zero"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Retained evidence and Ember staging",
+      "status": "PASSED_OFFLINE_REPORTED",
+      "evidenceScope": "27 acceptance tests; original public handlers unchanged"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Metadata executable",
+      "status": "BUILT_REVIEW_PENDING",
+      "evidenceScope": "685688 bytes; actual artifact review not established"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Live metadata",
+      "status": "NOT_EXERCISED",
+      "evidenceScope": "Requires reviewed executable"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Live route-driven lifecycle",
+      "status": "NOT_EXERCISED",
+      "evidenceScope": "Offline staging only"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "External DEX",
+      "status": "EXCLUDED_NATIVE_ONLY_SCOPE",
+      "evidenceScope": "No external LP integration"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Permanent liquidity custody",
+      "status": "NOT_ESTABLISHED",
+      "evidenceScope": "Two mutable dependency authorities observed"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Public route migration",
+      "status": "NOT_DEPLOYED",
+      "evidenceScope": "Original public handlers unchanged"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Independent production audit and setup",
+      "status": "NOT_ESTABLISHED",
+      "evidenceScope": "Production review required"
+    },
+    {
+      "milestone": "V6.0",
+      "gate": "Mainnet release",
+      "status": "BLOCKED",
+      "evidenceScope": "NO_GO_MAINNET"
+    }
+  ]
+}

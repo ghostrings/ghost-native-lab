@@ -1,0 +1,4 @@
+step,operation,phase,version,input_cap_integer,input_unit,base_in_raw,base_out_raw,quote_in_lamports,quote_out_lamports,unused_base_raw,unused_quote_lamports,fee_lamports,principal_lamports,base_reserve_raw,creator_due_lamports,platform_due_lamports,creator_paid_lamports,platform_paid_lamports,trader_lamports,trader_tokens_raw
+1,buy,curve,1,250000000,lamports,0,8105202216523,250000000,0,0,0,5000000,245000000,991894797783477,1500000,3500000,0,0,0,8105202216523
+2,split,curve,1,4052601108261,token_raw,0,0,0,0,0,0,0,245000000,991894797783477,1500000,3500000,0,0,0,8105202216523
+3,sell,curve,2,4052601108261,token_raw,4052601086130,0,0,120503469,22131,0,2459255,122037276,995947398869607,2237776,5221479,0,0,120503469,4052601130393

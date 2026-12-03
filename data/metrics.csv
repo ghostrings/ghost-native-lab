@@ -1,0 +1,26 @@
+milestone,metric,value,unit,source
+V5.6,coordinator_receipts,18,count,operator-reported terminal acceptance or compilation log
+V5.6,split_receipts,1,count,operator-reported terminal acceptance or compilation log
+V5.6,partial_sell_proceeds,120503469,lamports,operator-reported terminal acceptance or compilation log
+V5.6,rounding_change,22131,token raw units,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,funded_markets,2,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,traded_markets,2,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,coordinator_receipts,36,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,split_receipts,2,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,funding_sequence_receipts,6,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,second_mint_bootstrap_receipts,2,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,application_proofs,6,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,publication_chains,6,count,operator-reported terminal acceptance or compilation log
+V5.8 FIX1,cross_market_record_rejections,2,count,operator-reported terminal acceptance or compilation log
+V5.9,application_proofs,7,count,operator-reported terminal acceptance or compilation log
+V5.9,native_movement_proofs,5,count,operator-reported terminal acceptance or compilation log
+V5.9,coordinator_receipts,42,count,operator-reported terminal acceptance or compilation log
+V5.9,publication_chains,7,count,operator-reported terminal acceptance or compilation log
+V5.9,native_output_commitments,14,count,operator-reported terminal acceptance or compilation log
+V5.9,membership_observations,18,count,operator-reported terminal acceptance or compilation log
+V5.9,final_principal,88576623265,lamports,operator-reported terminal acceptance or compilation log
+V5.9,creator_paid,656540260,lamports,operator-reported terminal acceptance or compilation log
+V5.9,platform_paid,1531927276,lamports,operator-reported terminal acceptance or compilation log
+V5.9,mutable_authorities,2,count,operator-reported terminal acceptance or compilation log
+V6.0,offline_acceptance_tests,27,count,operator-reported terminal acceptance or compilation log
+V6.0,metadata_binary_size,685688,bytes,operator-reported terminal acceptance or compilation log

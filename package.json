@@ -1,0 +1,18 @@
+{
+  "name": "ghost-native-lab",
+  "version": "6.0.0-preview.1",
+  "private": true,
+  "type": "module",
+  "description": "GHOST native market accounting lab: exact integer simulations, native pool lifecycle and note splitting",
+  "repository": {"type": "git", "url": "git+https://github.com/ghostrings/ghost-native-lab.git"},
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "demo": "node scripts/simulate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "verify": "node scripts/verify.mjs",
+    "check": "npm run verify && npm test && npm run build",
+    "test:python": "python3 -B -m unittest discover -s tests -p test_*.py"
+  }
+}

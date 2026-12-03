@@ -1,0 +1,14 @@
+milestone,gate,status,evidence_scope
+V5.6,Same-owner note splitting,PASSED_LOCAL_REPORTED,18 coordinator receipts; 1 split receipt
+V5.7,Independent split recovery,PASSED_LOCAL_REPORTED,Separate recovery process; sibling simulation not submitted
+V5.8 FIX1,Two funded and traded markets,PASSED_LOCAL_REPORTED,2 assets; 36 coordinator receipts; first market unchanged
+V5.9,Native pool and fee claims,PASSED_LOCAL_REPORTED,42 receipts; 7 proofs; both liabilities zero
+V6.0,Retained evidence and Ember staging,PASSED_OFFLINE_REPORTED,27 acceptance tests; original public handlers unchanged
+V6.0,Metadata executable,BUILT_REVIEW_PENDING,685688 bytes; actual artifact review not established
+V6.0,Live metadata,NOT_EXERCISED,Requires reviewed executable
+V6.0,Live route-driven lifecycle,NOT_EXERCISED,Offline staging only
+V6.0,External DEX,EXCLUDED_NATIVE_ONLY_SCOPE,No external LP integration
+V6.0,Permanent liquidity custody,NOT_ESTABLISHED,Two mutable dependency authorities observed
+V6.0,Public route migration,NOT_DEPLOYED,Original public handlers unchanged
+V6.0,Independent production audit and setup,NOT_ESTABLISHED,Production review required
+V6.0,Mainnet release,BLOCKED,NO_GO_MAINNET
